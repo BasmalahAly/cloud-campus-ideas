@@ -13,7 +13,10 @@ A shared cloud-based space where university students can:
 **Student A contribution:** The idea focuses on making course resources easier to find and share by bringing them together in one organized space.
 
 ## Target Users
-To be completed by Student B.
+- University students who need to find lecture notes, slides, assignments, and study resources for their courses.
+- Students who want to share useful course materials with classmates in an organized space.
 
 ## Expected Benefits
-To be completed by Student B (2–3 benefits).
+- Makes course materials easier to find by keeping resources grouped by course in one shared space.
+- Helps students access and share study materials across devices when they need them.
+- Reduces time spent searching through messaging groups, separate platforms, and personal devices.
