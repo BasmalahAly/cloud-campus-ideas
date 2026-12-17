@@ -10,7 +10,6 @@ A shared cloud-based space where university students can:
 - Access the materials from different devices when they need them.
 - Keep resources grouped by course for easier discovery.
 
-**Student A contribution:** The idea focuses on making course resources easier to find and share by bringing them together in one organized space.
 
 ## Target Users
 - University students who need to find lecture notes, slides, assignments, and study resources for their courses.
