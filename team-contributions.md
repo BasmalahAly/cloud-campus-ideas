@@ -1,6 +1,6 @@
 # Cloud Campus Ideas Repository — Course Materials Cloud Space
 
-| Student | Name / display name | GitHub username | Responsibilities |
+| Student | Name | GitHub username | Responsibilities |
 |---|---|---|---|
 | Student A | BasmalahAly  | `BasmalahAly` | Wrote the project problem statement and contributed to the explanation of the proposed idea. |
 | Student B | habibaali11  | `habibaali11` | Identified the target users and expected benefits; prepared this team contributions file and the final documentation. |
